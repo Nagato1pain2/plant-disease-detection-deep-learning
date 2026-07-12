@@ -1,0 +1,8 @@
+tensorflow
+keras
+gradio
+numpy
+Pillow
+matplotlib
+seaborn
+scikit-learn
