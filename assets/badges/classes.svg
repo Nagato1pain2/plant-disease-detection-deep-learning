@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="24" role="img" aria-label="Classes: 38">
+  <title>Classes: 38</title>
+  <linearGradient id="s" x2="0" y2="100%">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".08"/>
+    <stop offset="1" stop-opacity=".08"/>
+  </linearGradient>
+  <clipPath id="r">
+    <rect width="89" height="24" rx="4"/>
+  </clipPath>
+  <g clip-path="url(#r)">
+    <rect width="61" height="24" fill="#555555"/>
+    <rect x="61" width="28" height="24" fill="#2EA44F"/>
+    <rect width="89" height="24" fill="url(#s)"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle"
+     font-family="Verdana,DejaVu Sans,sans-serif" font-size="11">
+    <text x="30.5" y="16" fill="#010101" fill-opacity=".3">Classes</text>
+    <text x="30.5" y="15">Classes</text>
+    <text x="75.0" y="16" fill="#010101" fill-opacity=".3">38</text>
+    <text x="75.0" y="15" fill="#ffffff">38</text>
+  </g>
+</svg>
