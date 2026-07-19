@@ -5,10 +5,10 @@
 ### A two-stage computer vision system for plant-leaf validation and disease classification
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white)
-[![Gradio](https://img.shields.io/badge/Gradio-App-FF7C00?logo=gradio&logoColor=white)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![Gradio](https://img.shields.io/badge/Gradio-App-FF7C00?logo=gradio&logoColor=white)](https://www.gradio.app/)
 [![Accuracy](https://img.shields.io/badge/Accuracy-93%25-brightgreen)](#model-performance)
-[![Classes](https://img.shields.io/badge/Classes-38-2EA44F)
+[![Classes](https://img.shields.io/badge/Classes-38-2EA44F)](#model-performance)
 </div>
 
 ---
