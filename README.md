@@ -4,13 +4,11 @@
 
 ### A two-stage computer vision system for plant-leaf validation and disease classification
 
-<p align="center">
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+"></a>
-  <a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white" alt="TensorFlow 2.x"></a>
-  <a href="https://www.gradio.app/"><img src="https://img.shields.io/badge/Gradio-App-FF7C00" alt="Gradio"></a>
-  <a href="#model-performance"><img src="https://img.shields.io/badge/Accuracy-93%25-brightgreen" alt="Accuracy 93%"></a>
-  <a href="#model-performance"><img src="https://img.shields.io/badge/Classes-38-2EA44F" alt="Classes 38"></a>
-</p>
+[![Python](assets/badges/python.svg)](https://www.python.org/)
+[![TensorFlow](assets/badges/tensorflow.svg)](https://www.tensorflow.org/)
+[![Gradio](assets/badges/gradio.svg)](https://www.gradio.app/)
+[![Accuracy](assets/badges/accuracy.svg)](#model-performance)
+[![Classes](assets/badges/classes.svg)](#model-performance)
 </div>
 
 ---
